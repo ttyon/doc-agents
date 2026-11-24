@@ -1,0 +1,20 @@
+[project]
+name = "decider-service"
+version = "0.1.0"
+description = "pplx-decider (MLX) 판별 서비스 — 모델 카드 지정 버전 고정"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "mlx==0.32.3",
+  "mlx-vlm==0.7.6",
+  "transformers==5.19.0",
+  "huggingface-hub==1.33.0",
+  "numpy==2.5.3",
+  "pillow==12.3.0",
+  "fastapi==0.142.2",
+  "uvicorn==0.54.0",
+]
+
+
+
+[tool.uv]
+package = false
