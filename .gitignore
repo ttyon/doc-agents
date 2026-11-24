@@ -1,0 +1,10 @@
+models/
+runs/
+logs/
+.venv/
+__pycache__/
+*.pyc
+data/*
+!data/*/
+data/*/*
+!data/*/SOURCES.md
