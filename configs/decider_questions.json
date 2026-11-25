@@ -1,0 +1,31 @@
+{
+  "verify": {
+    "type": "noul",
+    "instructions": "The image is a table from a Korean public-sector document. The state is an HTML transcription of that table made by an OCR model. Is the transcription fully faithful to the image: the text of every cell (every digit, and units such as 억원, 억불, 백만원, %), and the same rows, columns and merged cells?",
+    "criteria": {
+      "true": "Faithful: every cell's text, number and unit, and the row/column/merge structure match the image",
+      "false": "Not faithful: some cell's text, number or unit differs, or a row, column or merged cell is missing or extra"
+    }
+  },
+  "route": {
+    "type": "choice",
+    "instructions": "What kind of table is shown in the image?",
+    "criteria": {
+      "budget": "예산·결산·재정 표: 금액(억원·백만원 등)과 증감·비율이 주를 이룸",
+      "statistics": "통계 표: 연도·지역·항목별 수치가 주를 이룸 (금액이 아니거나 혼합)",
+      "text_list": "목록형·설명형 표: 글머리표나 문장이 셀의 대부분",
+      "simple": "짧고 단순한 표: 5행 이하, 병합 셀 거의 없음"
+    }
+  },
+  "complexity": {
+    "type": "score",
+    "instructions": "How hard is this table to transcribe exactly (size, merged cells, multi-level headers)?",
+    "criteria": [
+      "very easy",
+      "easy",
+      "medium",
+      "hard",
+      "very hard"
+    ]
+  }
+}
