@@ -1,0 +1,35 @@
+{
+  "S4_rule": {
+    "tau": 0.5,
+    "rho": 0.8,
+    "kappa": null,
+    "type_map": {}
+  },
+  "S5_decider": {
+    "tau": 0.1,
+    "rho": 0.8,
+    "kappa": null,
+    "type_map": {}
+  },
+  "S6_selector": {
+    "tau": 0.1,
+    "rho": 0.8,
+    "kappa": null,
+    "type_map": {}
+  },
+  "S7_route": {
+    "tau": 0.1,
+    "rho": 0.8,
+    "kappa": 2.5,
+    "type_map": {
+      "statistics": "C",
+      "budget": "C"
+    }
+  },
+  "S8_keep_best": {
+    "tau": 0.1,
+    "rho": 0.8,
+    "kappa": null,
+    "type_map": {}
+  }
+}
